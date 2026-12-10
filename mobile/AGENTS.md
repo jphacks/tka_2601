@@ -21,7 +21,7 @@ npx expo-doctor             # diagnose dependency and config issues
 npx expo install --fix      # fix incompatible package versions
 ```
 
-Run lint and typecheck before declaring any task done.
+Run lint and typecheck for changes to mobile code, dependencies, or app or build configuration. For docs-only changes, check the affected instructions.
 
 ## Navigation & Routing
 
