@@ -1,0 +1,1566 @@
+[
+ {
+  "id": "vlme30",
+  "name": "Panasonic VL-ME30 / ME25 / ME31 / MGZ30",
+  "group": "戸建て",
+  "W": 129,
+  "H": 169,
+  "D": 29,
+  "problems": [],
+  "cautions": [],
+  "band_kit": "L",
+  "overlap": 111.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 61.5,
+  "band_y": -23.0,
+  "sg": 1,
+  "reach": [
+   29.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "通話／終了",
+    "role": "talk",
+    "x": 0,
+    "y": -52.0,
+    "runner_x": 0.0,
+    "finger": 0.0,
+    "reach": 29.0,
+    "w": 119,
+    "h": 40
+   }
+  ],
+  "floor_z": 2.1,
+  "side": {
+   "profile": "段付き",
+   "shell": 14,
+   "inset": 2
+  },
+  "pads_L": [
+   -42.5,
+   -4.5
+  ],
+  "pads_R": [
+   -42.5,
+   -4.5
+  ],
+  "wing_y": [
+   -55.0,
+   9.0
+  ],
+  "wing_yL": [
+   -55.5,
+   8.5
+  ],
+  "wing_yR": [
+   -55.5,
+   8.5
+  ],
+  "main_side": "R",
+  "mic_dist": 66.0,
+  "wing_y_from_bottom": [
+   29.5,
+   93.5
+  ],
+  "dock_x": 82.5,
+  "travel_max_mm": 82.0,
+  "travel_s": 1.0,
+  "verdict": "○"
+ },
+ {
+  "id": "vlmwd302",
+  "name": "Panasonic VL-MWD302 / MWE210 / MWZ200 / ME35 / MV38 / MN35A",
+  "group": "戸建て",
+  "W": 143,
+  "H": 186,
+  "D": 23.5,
+  "problems": [],
+  "cautions": [],
+  "band_kit": "L",
+  "overlap": 97.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 58.5,
+  "band_y": -34.5,
+  "sg": 1,
+  "reach": [
+   37.5
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "x": -35,
+    "y": -72.0,
+    "runner_x": -35.0,
+    "finger": 0.0,
+    "reach": 37.5,
+    "w": 66,
+    "h": 28
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "x": 35,
+    "y": -72.0,
+    "runner_x": 35.0,
+    "finger": 0.0,
+    "reach": 37.5,
+    "w": 66,
+    "h": 28
+   }
+  ],
+  "floor_z": 2.1,
+  "side": {
+   "profile": "段付き",
+   "shell": 14,
+   "inset": 5
+  },
+  "pads_L": [
+   -54.0,
+   -16.0
+  ],
+  "pads_R": [
+   -60.0,
+   -22.0
+  ],
+  "wing_y": [
+   -66.5,
+   -2.5
+  ],
+  "wing_yL": [
+   -67.0,
+   -3.0
+  ],
+  "wing_yR": [
+   -73.0,
+   -9.0
+  ],
+  "main_side": "R",
+  "mic_dist": 112.0,
+  "wing_y_from_bottom": [
+   26.5,
+   90.5
+  ],
+  "dock_x": 89.5,
+  "travel_max_mm": 124.0,
+  "travel_s": 1.6,
+  "verdict": "○"
+ },
+ {
+  "id": "vlmwd505",
+  "name": "Panasonic VL-MWD505 / X50AHF",
+  "group": "戸建て",
+  "W": 165,
+  "H": 192,
+  "D": 27,
+  "problems": [],
+  "cautions": [],
+  "band_kit": "L",
+  "overlap": 75.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 50.0,
+  "band_y": -46.0,
+  "sg": 1,
+  "reach": [
+   32.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "x": -44,
+    "y": -78.0,
+    "runner_x": -44.0,
+    "finger": 0.0,
+    "reach": 32.0,
+    "w": 62,
+    "h": 26
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "x": 44,
+    "y": -78.0,
+    "runner_x": 44.0,
+    "finger": 0.0,
+    "reach": 32.0,
+    "w": 62,
+    "h": 26
+   }
+  ],
+  "floor_z": 1.4,
+  "side": {
+   "profile": "段付き",
+   "shell": 17,
+   "inset": 5
+  },
+  "pads_L": [
+   -65.0,
+   -27.0
+  ],
+  "pads_R": [
+   -65.0,
+   -27.0
+  ],
+  "wing_y": [
+   -78.0,
+   -14.0
+  ],
+  "wing_yL": [
+   -78.0,
+   -14.0
+  ],
+  "wing_yR": [
+   -78.0,
+   -14.0
+  ],
+  "main_side": "R",
+  "mic_dist": 41.0,
+  "wing_y_from_bottom": [
+   18.0,
+   82.0
+  ],
+  "dock_x": 100.5,
+  "travel_max_mm": 144.0,
+  "travel_s": 1.8,
+  "verdict": "○"
+ },
+ {
+  "id": "vlx70",
+  "name": "Panasonic VL-X70AHF / MX70A（画面キーのみ）",
+  "group": "戸建て",
+  "W": 192,
+  "H": 135,
+  "D": 29,
+  "problems": [],
+  "cautions": [
+   "右の翼が側面の部品の前にかぶる（23 mm。すき間 6 mm の中）",
+   "タッチ式のキー: 導電の先が要る（未検証）"
+  ],
+  "band_kit": "L",
+  "overlap": 48.0,
+  "rows": 1,
+  "band_side": "下",
+  "band_y_from_bottom": 8.0,
+  "band_y": -59.5,
+  "sg": -1,
+  "reach": [
+   32.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "画面の通話",
+    "role": "talk",
+    "x": -14,
+    "y": -27.5,
+    "runner_x": -14.0,
+    "finger": 0.0,
+    "reach": 32.0,
+    "w": 30,
+    "h": 12
+   },
+   {
+    "label": "画面の終了",
+    "role": "end",
+    "x": 49,
+    "y": -27.5,
+    "runner_x": 49.0,
+    "finger": 0.0,
+    "reach": 32.0,
+    "w": 30,
+    "h": 12
+   }
+  ],
+  "floor_z": 1.0,
+  "tag_over_screen": 34.0,
+  "side": {
+   "profile": "段付き",
+   "shell": 16,
+   "inset": 5
+  },
+  "pads_L": [
+   -52.5,
+   -14.5
+  ],
+  "pads_R": [
+   -52.5,
+   -33.5
+  ],
+  "wing_y": [
+   -65.5,
+   -1.5
+  ],
+  "wing_yL": [
+   -65.5,
+   -1.5
+  ],
+  "wing_yR": [
+   -65.5,
+   -1.5
+  ],
+  "main_side": "L",
+  "mic_dist": 39.0,
+  "wing_y_from_bottom": [
+   2.0,
+   66.0
+  ],
+  "dock_x": -114.0,
+  "travel_max_mm": 163.0,
+  "travel_s": 2.0,
+  "verdict": "△"
+ },
+ {
+  "id": "vlme50",
+  "name": "Panasonic VL-ME50",
+  "group": "戸建て",
+  "W": 161,
+  "H": 186,
+  "D": 23,
+  "problems": [],
+  "cautions": [],
+  "band_kit": "L",
+  "overlap": 79.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 59.0,
+  "band_y": -34.0,
+  "sg": 1,
+  "reach": [
+   38.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "x": -40,
+    "y": -72.0,
+    "runner_x": -40.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 70,
+    "h": 28
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "x": 40,
+    "y": -72.0,
+    "runner_x": 40.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 70,
+    "h": 28
+   }
+  ],
+  "floor_z": 1.4,
+  "side": {
+   "profile": "段付き",
+   "shell": 14,
+   "inset": 3
+  },
+  "pads_L": [
+   -53.0,
+   -15.0
+  ],
+  "pads_R": [
+   -59.0,
+   -21.0
+  ],
+  "wing_y": [
+   -66.0,
+   -2.0
+  ],
+  "wing_yL": [
+   -66.0,
+   -2.0
+  ],
+  "wing_yR": [
+   -72.0,
+   -8.0
+  ],
+  "main_side": "R",
+  "mic_dist": 108.0,
+  "wing_y_from_bottom": [
+   27.0,
+   91.0
+  ],
+  "dock_x": 98.5,
+  "travel_max_mm": 138.0,
+  "travel_s": 1.7,
+  "rough": true,
+  "verdict": "○"
+ },
+ {
+  "id": "vlmwh705",
+  "name": "Panasonic VL-MWH705 / SWZ700 / SWE710",
+  "group": "戸建て",
+  "W": 210,
+  "H": 183.5,
+  "D": 29,
+  "problems": [],
+  "cautions": [],
+  "band_kit": "L",
+  "overlap": 30.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 58.5,
+  "band_y": -33.25,
+  "sg": 1,
+  "reach": [
+   28.8
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "x": -65,
+    "y": -62.0,
+    "runner_x": -65.0,
+    "finger": 0.0,
+    "reach": 28.8,
+    "w": 70,
+    "h": 24
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "x": 65,
+    "y": -62.0,
+    "runner_x": 65.0,
+    "finger": 0.0,
+    "reach": 28.8,
+    "w": 70,
+    "h": 24
+   }
+  ],
+  "floor_z": 1.4,
+  "tag_over_screen": 9.0,
+  "side": {
+   "profile": "段付き",
+   "shell": 20,
+   "inset": 7
+  },
+  "pads_L": [
+   -52.75,
+   -14.75
+  ],
+  "pads_R": [
+   -74.75,
+   -36.75
+  ],
+  "wing_y": [
+   -65.25,
+   -1.25
+  ],
+  "wing_yL": [
+   -65.75,
+   -1.75
+  ],
+  "wing_yR": [
+   -87.75,
+   -23.75
+  ],
+  "main_side": "R",
+  "mic_dist": 40.0,
+  "wing_y_from_bottom": [
+   26.5,
+   90.5
+  ],
+  "dock_x": 123.0,
+  "travel_max_mm": 188.0,
+  "travel_s": 2.4,
+  "rough": true,
+  "verdict": "○"
+ },
+ {
+  "id": "js1me",
+  "name": "Aiphone JS-1ME-T",
+  "group": "戸建て",
+  "W": 129,
+  "H": 169,
+  "D": 28,
+  "problems": [],
+  "cautions": [
+   "左の翼が側面の部品の前にかぶる（3 mm。すき間 6 mm の中）"
+  ],
+  "band_kit": "L",
+  "overlap": 111.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 53.0,
+  "band_y": -31.5,
+  "sg": 1,
+  "reach": [
+   30.5
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "通話／終了",
+    "role": "talk",
+    "x": 0,
+    "y": -62.0,
+    "runner_x": 0.0,
+    "finger": 0.0,
+    "reach": 30.5,
+    "w": 112,
+    "h": 26
+   }
+  ],
+  "floor_z": 2.1,
+  "side": {
+   "profile": "段付き",
+   "shell": 16,
+   "inset": 5
+  },
+  "pads_L": [
+   -24.5,
+   13.5
+  ],
+  "pads_R": [
+   -56.5,
+   -18.5
+  ],
+  "wing_y": [
+   -63.5,
+   0.5
+  ],
+  "wing_yL": [
+   -37.5,
+   26.5
+  ],
+  "wing_yR": [
+   -69.5,
+   -5.5
+  ],
+  "main_side": "R",
+  "mic_dist": 95.0,
+  "wing_y_from_bottom": [
+   21.0,
+   85.0
+  ],
+  "dock_x": 82.5,
+  "travel_max_mm": 82.0,
+  "travel_s": 1.0,
+  "verdict": "○"
+ },
+ {
+  "id": "jl1m",
+  "name": "Aiphone JL-1M-T",
+  "group": "戸建て",
+  "W": 130,
+  "H": 170,
+  "D": 26,
+  "problems": [],
+  "cautions": [],
+  "band_kit": "L",
+  "overlap": 110.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 61.0,
+  "band_y": -24.0,
+  "sg": 1,
+  "reach": [
+   38.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "通話／終了",
+    "role": "talk",
+    "x": 38,
+    "y": -62.0,
+    "runner_x": 38.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 40,
+    "h": 26
+   }
+  ],
+  "floor_z": 1.4,
+  "side": {
+   "profile": "角が大きく丸い（寸法なし）",
+   "shell": null,
+   "inset": null
+  },
+  "pads_L": [
+   -43.0,
+   -5.0
+  ],
+  "pads_R": [
+   -43.0,
+   -5.0
+  ],
+  "wing_y": [
+   -56.0,
+   8.0
+  ],
+  "wing_yL": [
+   -56.0,
+   8.0
+  ],
+  "wing_yR": [
+   -56.0,
+   8.0
+  ],
+  "main_side": "R",
+  "mic_dist": 66.0,
+  "wing_y_from_bottom": [
+   29.0,
+   93.0
+  ],
+  "dock_x": 83.0,
+  "travel_max_mm": 45.0,
+  "travel_s": 0.6,
+  "rough": true,
+  "verdict": "○"
+ },
+ {
+  "id": "jq1me",
+  "name": "Aiphone JQ-1ME-T",
+  "group": "戸建て",
+  "W": 130,
+  "H": 170,
+  "D": 26,
+  "problems": [],
+  "cautions": [],
+  "band_kit": "L",
+  "overlap": 110.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 61.0,
+  "band_y": -24.0,
+  "sg": 1,
+  "reach": [
+   38.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "通話／終了",
+    "role": "talk",
+    "x": 0,
+    "y": -62.0,
+    "runner_x": 0.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 100,
+    "h": 26
+   }
+  ],
+  "floor_z": 1.4,
+  "side": {
+   "profile": "段付き（寸法なし）",
+   "shell": null,
+   "inset": null
+  },
+  "pads_L": [
+   -18.0,
+   20.0
+  ],
+  "pads_R": [
+   -43.0,
+   -5.0
+  ],
+  "wing_y": [
+   -56.0,
+   8.0
+  ],
+  "wing_yL": [
+   -31.0,
+   33.0
+  ],
+  "wing_yR": [
+   -56.0,
+   8.0
+  ],
+  "main_side": "R",
+  "mic_dist": 73.0,
+  "wing_y_from_bottom": [
+   29.0,
+   93.0
+  ],
+  "dock_x": 83.0,
+  "travel_max_mm": 83.0,
+  "travel_s": 1.0,
+  "rough": true,
+  "verdict": "○"
+ },
+ {
+  "id": "ws2med",
+  "name": "Aiphone WS-2MED-T / WS-1ME-T / JT-2ME-T / JU-1MEK",
+  "group": "戸建て",
+  "W": 135,
+  "H": 180,
+  "D": 22,
+  "problems": [],
+  "cautions": [
+   "左の翼が側面の部品の前にかぶる（1 mm。すき間 6 mm の中）"
+  ],
+  "band_kit": "L",
+  "overlap": 105.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 55.0,
+  "band_y": -35.0,
+  "sg": 1,
+  "reach": [
+   38.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "通話／終了",
+    "role": "talk",
+    "x": 0,
+    "y": -73.0,
+    "runner_x": 0.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 100,
+    "h": 16
+   }
+  ],
+  "floor_z": 1.4,
+  "side": {
+   "profile": "段付き",
+   "shell": 16,
+   "inset": 3
+  },
+  "pads_L": [
+   -75.0,
+   -37.0
+  ],
+  "pads_R": [
+   -54.0,
+   -16.0
+  ],
+  "wing_y": [
+   -67.0,
+   -3.0
+  ],
+  "wing_yL": [
+   -88.0,
+   -24.0
+  ],
+  "wing_yR": [
+   -67.0,
+   -3.0
+  ],
+  "main_side": "R",
+  "mic_dist": 51.0,
+  "wing_y_from_bottom": [
+   23.0,
+   87.0
+  ],
+  "dock_x": 85.5,
+  "travel_max_mm": 86.0,
+  "travel_s": 1.1,
+  "rough": true,
+  "verdict": "○"
+ },
+ {
+  "id": "wk2me",
+  "name": "Aiphone WK-2ME-T（静電キー）",
+  "group": "戸建て",
+  "W": 150,
+  "H": 186,
+  "D": 27.5,
+  "problems": [],
+  "cautions": [
+   "タッチ式のキー: 導電の先が要る（未検証）"
+  ],
+  "band_kit": "L",
+  "overlap": 90.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 63.0,
+  "band_y": -30.0,
+  "sg": 1,
+  "reach": [
+   38.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "静電の通話",
+    "role": "talk",
+    "x": -40,
+    "y": -68.0,
+    "runner_x": -40.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 50,
+    "h": 20
+   },
+   {
+    "label": "静電の終了",
+    "role": "end",
+    "x": 40,
+    "y": -68.0,
+    "runner_x": 40.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 50,
+    "h": 20
+   }
+  ],
+  "floor_z": 1.0,
+  "side": {
+   "profile": "段付き",
+   "shell": 17,
+   "inset": 4
+  },
+  "pads_L": [
+   -49.0,
+   -11.0
+  ],
+  "pads_R": [
+   -49.0,
+   -11.0
+  ],
+  "wing_y": [
+   -62.0,
+   2.0
+  ],
+  "wing_yL": [
+   -62.0,
+   2.0
+  ],
+  "wing_yR": [
+   -62.0,
+   2.0
+  ],
+  "main_side": null,
+  "mic_dist": null,
+  "wing_y_from_bottom": [
+   31.0,
+   95.0
+  ],
+  "dock_x": -93.0,
+  "travel_max_mm": 133.0,
+  "travel_s": 1.7,
+  "rough": true,
+  "verdict": "△"
+ },
+ {
+  "id": "vsmge20",
+  "name": "Panasonic VS-MGE20 / VL-MGE20（充電台）",
+  "group": "子機",
+  "W": 80,
+  "H": 123,
+  "D": 24.5,
+  "problems": [],
+  "cautions": [
+   "充電台に立てる子機: 手に持って使うなら、帯ごと持ち上げることになる",
+   "小さいキー（短い辺 8 mm）: 止まる位置の誤差は ±1.4 mm まで"
+  ],
+  "band_kit": "S",
+  "overlap": 60.0,
+  "rows": 2,
+  "band_side": "上",
+  "band_y_from_bottom": 57.5,
+  "band_y": -4.0,
+  "sg": 1,
+  "reach": [
+   38.0,
+   16.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "終了",
+    "role": "end",
+    "x": 26,
+    "y": -42.0,
+    "runner_x": 31.0,
+    "finger": -5.0,
+    "reach": 38.0,
+    "w": 9,
+    "h": 9
+   },
+   {
+    "label": "通話",
+    "role": "talk",
+    "x": -25,
+    "y": -20.0,
+    "runner_x": -30.0,
+    "finger": 5.0,
+    "reach": 16.0,
+    "w": 14,
+    "h": 8
+   }
+  ],
+  "floor_z": 2.1,
+  "tag_over_screen": 8.0,
+  "side": {
+   "profile": "不明（背面は丸い）",
+   "shell": null,
+   "inset": null
+  },
+  "pads_L": [
+   -23.5,
+   14.5
+  ],
+  "pads_R": [
+   -23.5,
+   14.5
+  ],
+  "wing_y": [
+   -36.0,
+   28.0
+  ],
+  "wing_yL": [
+   -36.5,
+   27.5
+  ],
+  "wing_yR": [
+   -36.5,
+   27.5
+  ],
+  "main_side": "R",
+  "mic_dist": 47.0,
+  "wing_y_from_bottom": [
+   25.5,
+   89.5
+  ],
+  "dock_x": 58.0,
+  "travel_max_mm": 88.0,
+  "travel_s": 1.1,
+  "verdict": "△"
+ },
+ {
+  "id": "vlwd623",
+  "name": "Panasonic VL-WD623 / WD616",
+  "group": "子機",
+  "W": 52,
+  "H": 173,
+  "D": 30,
+  "problems": [],
+  "cautions": [
+   "小さいキー（短い辺 8 mm）: 止まる位置の誤差は ±1.4 mm まで"
+  ],
+  "band_kit": "S",
+  "overlap": 88.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 101.0,
+  "band_y": 14.5,
+  "sg": 1,
+  "reach": [
+   38.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "x": -12,
+    "y": -23.5,
+    "runner_x": -12.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 14,
+    "h": 8
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "x": 12,
+    "y": -23.5,
+    "runner_x": 12.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 14,
+    "h": 8
+   }
+  ],
+  "floor_z": 2.1,
+  "side": {
+   "profile": "不明",
+   "shell": null,
+   "inset": null
+  },
+  "pads_L": [
+   -4.5,
+   33.5
+  ],
+  "pads_R": [
+   -4.5,
+   33.5
+  ],
+  "wing_y": [
+   -17.5,
+   46.5
+  ],
+  "wing_yL": [
+   -17.5,
+   46.5
+  ],
+  "wing_yR": [
+   -17.5,
+   46.5
+  ],
+  "main_side": "L",
+  "mic_dist": 85.0,
+  "wing_y_from_bottom": [
+   69.0,
+   133.0
+  ],
+  "dock_x": -44.0,
+  "travel_max_mm": 56.0,
+  "travel_s": 0.7,
+  "verdict": "△"
+ },
+ {
+  "id": "ws2wd",
+  "name": "Aiphone WS-2WD",
+  "group": "子機",
+  "W": 55,
+  "H": 160,
+  "D": 27.5,
+  "problems": [],
+  "cautions": [
+   "小さいキー（短い辺 10 mm）: 止まる位置の誤差は ±2.4 mm まで"
+  ],
+  "band_kit": "S",
+  "overlap": 85.0,
+  "rows": 2,
+  "band_side": "上",
+  "band_y_from_bottom": 83.0,
+  "band_y": 3.0,
+  "sg": 1,
+  "reach": [
+   38.0,
+   18.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "終了",
+    "role": "end",
+    "x": 0,
+    "y": -35.0,
+    "runner_x": 5.0,
+    "finger": -5.0,
+    "reach": 38.0,
+    "w": 30,
+    "h": 10
+   },
+   {
+    "label": "通話",
+    "role": "talk",
+    "x": 0,
+    "y": -15.0,
+    "runner_x": -5.0,
+    "finger": 5.0,
+    "reach": 18.0,
+    "w": 30,
+    "h": 10
+   }
+  ],
+  "floor_z": 2.1,
+  "side": {
+   "profile": "不明（上が薄い）",
+   "shell": null,
+   "inset": null
+  },
+  "pads_L": [
+   -16.0,
+   22.0
+  ],
+  "pads_R": [
+   -16.0,
+   22.0
+  ],
+  "wing_y": [
+   -29.0,
+   35.0
+  ],
+  "wing_yL": [
+   -29.0,
+   35.0
+  ],
+  "wing_yR": [
+   -29.0,
+   35.0
+  ],
+  "main_side": "L",
+  "mic_dist": 71.0,
+  "wing_y_from_bottom": [
+   51.0,
+   115.0
+  ],
+  "dock_x": -45.5,
+  "travel_max_mm": 50.0,
+  "travel_s": 0.6,
+  "rough": true,
+  "verdict": "△"
+ },
+ {
+  "id": "wl1me",
+  "name": "Aiphone WL-1ME",
+  "group": "子機",
+  "W": 57,
+  "H": 149,
+  "D": 27,
+  "problems": [],
+  "cautions": [
+   "小さいキー（短い辺 10 mm）: 止まる位置の誤差は ±2.4 mm まで"
+  ],
+  "band_kit": "S",
+  "overlap": 83.0,
+  "rows": 2,
+  "band_side": "上",
+  "band_y_from_bottom": 70.5,
+  "band_y": -4.0,
+  "sg": 1,
+  "reach": [
+   38.0,
+   14.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "終了",
+    "role": "end",
+    "x": 0,
+    "y": -42.0,
+    "runner_x": 5.0,
+    "finger": -5.0,
+    "reach": 38.0,
+    "w": 20,
+    "h": 10
+   },
+   {
+    "label": "通話",
+    "role": "talk",
+    "x": 0,
+    "y": -18.0,
+    "runner_x": -5.0,
+    "finger": 5.0,
+    "reach": 14.0,
+    "w": 38,
+    "h": 10
+   }
+  ],
+  "floor_z": 2.1,
+  "side": {
+   "profile": "不明",
+   "shell": null,
+   "inset": null
+  },
+  "pads_L": [
+   -23.5,
+   14.5
+  ],
+  "pads_R": [
+   -23.5,
+   14.5
+  ],
+  "wing_y": [
+   -36.0,
+   28.0
+  ],
+  "wing_yL": [
+   -36.5,
+   27.5
+  ],
+  "wing_yR": [
+   -36.5,
+   27.5
+  ],
+  "main_side": "L",
+  "mic_dist": 63.0,
+  "wing_y_from_bottom": [
+   38.5,
+   102.5
+  ],
+  "dock_x": -46.5,
+  "travel_max_mm": 52.0,
+  "travel_s": 0.7,
+  "rough": true,
+  "verdict": "△"
+ },
+ {
+  "id": "dearis",
+  "name": "Aiphone dearis VM-RMVU",
+  "group": "集合",
+  "W": 180,
+  "H": 240,
+  "D": 14.8,
+  "problems": [],
+  "cautions": [
+   "インターホンのマイクまで 157 mm（右の翼から）",
+   "奥行き 14.8 mm: 翼と壁のすき間が 2.8 mm"
+  ],
+  "band_kit": "L",
+  "overlap": 60.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 58.0,
+  "band_y": -62.0,
+  "sg": 1,
+  "reach": [
+   30.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "解錠",
+    "role": "unlock",
+    "x": -52,
+    "y": -92.0,
+    "runner_x": -52.0,
+    "finger": 0.0,
+    "reach": 30.0,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "label": "通話",
+    "role": "talk",
+    "x": 0,
+    "y": -92.0,
+    "runner_x": 0.0,
+    "finger": 0.0,
+    "reach": 30.0,
+    "w": 40,
+    "h": 17
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "x": 52,
+    "y": -92.0,
+    "runner_x": 52.0,
+    "finger": 0.0,
+    "reach": 30.0,
+    "w": 40,
+    "h": 17
+   }
+  ],
+  "floor_z": 2.1,
+  "side": {
+   "profile": "埋込。出っ張りは前から 8.6 mm で最大、前後へわずかに細る",
+   "shell": null,
+   "inset": null
+  },
+  "pads_L": [
+   -83.0,
+   -45.0
+  ],
+  "pads_R": [
+   -81.0,
+   -43.0
+  ],
+  "wing_y": [
+   -94.0,
+   -30.0
+  ],
+  "wing_yL": [
+   -96.0,
+   -32.0
+  ],
+  "wing_yR": [
+   -94.0,
+   -30.0
+  ],
+  "main_side": "R",
+  "mic_dist": 157.0,
+  "wing_y_from_bottom": [
+   26.0,
+   90.0
+  ],
+  "dock_x": 108.0,
+  "travel_max_mm": 160.0,
+  "travel_s": 2.0,
+  "verdict": "△"
+ },
+ {
+  "id": "gbm2mka",
+  "name": "Aiphone PATMOα GBM-2MKA",
+  "group": "集合",
+  "W": 122,
+  "H": 217,
+  "D": 23.5,
+  "problems": [],
+  "cautions": [],
+  "band_kit": "L",
+  "overlap": 118.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 61.5,
+  "band_y": -47.0,
+  "sg": 1,
+  "reach": [
+   38.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "解錠",
+    "role": "unlock",
+    "x": -40,
+    "y": -85.0,
+    "runner_x": -40.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 30,
+    "h": 16
+   },
+   {
+    "label": "通話",
+    "role": "talk",
+    "x": 0,
+    "y": -85.0,
+    "runner_x": 0.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 30,
+    "h": 16
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "x": 40,
+    "y": -85.0,
+    "runner_x": 40.0,
+    "finger": 0.0,
+    "reach": 38.0,
+    "w": 30,
+    "h": 16
+   }
+  ],
+  "floor_z": 2.1,
+  "side": {
+   "profile": "前の板 + わずかに引っ込んだ後部",
+   "shell": null,
+   "inset": null
+  },
+  "pads_L": [
+   -66.5,
+   -28.5
+  ],
+  "pads_R": [
+   -66.5,
+   -28.5
+  ],
+  "wing_y": [
+   -79.0,
+   -15.0
+  ],
+  "wing_yL": [
+   -79.5,
+   -15.5
+  ],
+  "wing_yR": [
+   -79.5,
+   -15.5
+  ],
+  "main_side": null,
+  "mic_dist": null,
+  "wing_y_from_bottom": [
+   29.5,
+   93.5
+  ],
+  "dock_x": -79.0,
+  "travel_max_mm": 119.0,
+  "travel_s": 1.5,
+  "rough": true,
+  "verdict": "○"
+ },
+ {
+  "id": "gbm2ms",
+  "name": "Aiphone GBM-2MS（埋込）",
+  "group": "集合",
+  "W": 135,
+  "H": 120,
+  "D": 18.5,
+  "problems": [],
+  "cautions": [
+   "左の翼が側面の部品の前にかぶる（10 mm。すき間 6 mm の中）"
+  ],
+  "band_kit": "L",
+  "overlap": 105.0,
+  "rows": 1,
+  "band_side": "下",
+  "band_y_from_bottom": 8.0,
+  "band_y": -52.0,
+  "sg": -1,
+  "reach": [
+   14.0
+  ],
+  "band_covers": [],
+  "presses": [
+   {
+    "label": "解錠",
+    "role": "unlock",
+    "x": -45,
+    "y": -38.0,
+    "runner_x": -45.0,
+    "finger": 0.0,
+    "reach": 14.0,
+    "w": 34,
+    "h": 14
+   },
+   {
+    "label": "通話",
+    "role": "talk",
+    "x": 0,
+    "y": -38.0,
+    "runner_x": 0.0,
+    "finger": 0.0,
+    "reach": 14.0,
+    "w": 34,
+    "h": 14
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "x": 45,
+    "y": -38.0,
+    "runner_x": 45.0,
+    "finger": 0.0,
+    "reach": 14.0,
+    "w": 34,
+    "h": 14
+   }
+  ],
+  "floor_z": 2.1,
+  "tag_over_screen": 9.0,
+  "side": {
+   "profile": "前の 12 mm は垂直、その後ろ 6.5 mm は壁側へ細る",
+   "shell": 12,
+   "inset": 2
+  },
+  "pads_L": [
+   -45.0,
+   -26.0
+  ],
+  "pads_R": [
+   -45.0,
+   -7.0
+  ],
+  "wing_y": [
+   -58.0,
+   6.0
+  ],
+  "wing_yL": [
+   -58.0,
+   6.0
+  ],
+  "wing_yR": [
+   -58.0,
+   6.0
+  ],
+  "main_side": "L",
+  "mic_dist": 36.0,
+  "wing_y_from_bottom": [
+   2.0,
+   66.0
+  ],
+  "dock_x": -85.5,
+  "travel_max_mm": 130.0,
+  "travel_s": 1.6,
+  "rough": true,
+  "verdict": "○"
+ },
+ {
+  "id": "gbm2m7",
+  "name": "Aiphone GBM-2M7（画面キーのみ）",
+  "group": "集合",
+  "W": 210,
+  "H": 155,
+  "D": 26.8,
+  "problems": [],
+  "cautions": [
+   "帯が隠す: 画面 0.5 mm",
+   "タッチ式のキー: 導電の先が要る（未検証）"
+  ],
+  "band_kit": "L",
+  "overlap": 30.0,
+  "rows": 1,
+  "band_side": "上",
+  "band_y_from_bottom": 147.0,
+  "band_y": 69.5,
+  "sg": 1,
+  "reach": [
+   19.5
+  ],
+  "band_covers": [
+   "画面 0.5 mm"
+  ],
+  "presses": [
+   {
+    "label": "画面の解錠",
+    "role": "unlock",
+    "x": -72,
+    "y": 50.0,
+    "runner_x": -72.0,
+    "finger": 0.0,
+    "reach": 19.5,
+    "w": 34,
+    "h": 14
+   },
+   {
+    "label": "画面の話す",
+    "role": "talk",
+    "x": 72,
+    "y": 50.0,
+    "runner_x": 72.0,
+    "finger": 0.0,
+    "reach": 19.5,
+    "w": 34,
+    "h": 14
+   }
+  ],
+  "floor_z": 1.0,
+  "tag_over_screen": 44.0,
+  "side": {
+   "profile": "前の 14.5 mm は垂直、後ろ 12 mm は内側へ細る",
+   "shell": 14.5,
+   "inset": 3
+  },
+  "pads_L": [
+   24.5,
+   62.5
+  ],
+  "pads_R": [
+   24.5,
+   62.5
+  ],
+  "wing_y": [
+   11.5,
+   75.5
+  ],
+  "wing_yL": [
+   11.5,
+   75.5
+  ],
+  "wing_yR": [
+   11.5,
+   75.5
+  ],
+  "main_side": "L",
+  "mic_dist": 89.0,
+  "wing_y_from_bottom": [
+   89.0,
+   153.0
+  ],
+  "dock_x": -123.0,
+  "travel_max_mm": 195.0,
+  "travel_s": 2.4,
+  "rough": true,
+  "verdict": "△"
+ }
+]

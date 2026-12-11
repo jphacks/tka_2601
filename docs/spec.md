@@ -168,8 +168,9 @@ VS-MGE20 の通話方式は「音声交互自動切替方式」である。取�
 
 ### 3.8 声の出力は PSoC 6 の I2S アンプで行う
 
-PSoC 6 の基板にはスピーカーも音声出力の回路もなく、端子でスピーカーを直接鳴らすこともできない。PSoC 6 の I2S 出力に I2S アンプ（MAX98357A を載せたモジュール）をつなぎ、手持ちのスピーカー DXYD40-22P-4A（40mm・4Ω・3W）を鳴らす。
+PSoC 6 の基板にはスピーカーも音声出力の回路もなく、端子でスピーカーを直接鳴らすこともできない。PSoC 6 の I2S 出力に I2S アンプ（MAX98357A を載せたモジュール）をつなぎ、手持ちのスピーカー（直径 20 mm・8 Ω・1 W）を鳴らす。秋葉原のマルツで買ったもので、購入時に見ていた品はマルツの GB 20-A（直径 20±0.2 mm、厚さ 3.7 mm、定格 1 W・最大 1.5 W）である。買った現物の型番は確かめていない。筐体に収めるため、厚さ 4 mm 以下を設計の条件とする。初期の試作で使った DXYD40-22P-4A（40mm・4Ω・3W）は、筐体に入らないため使わない。
 
+- 定格が 1 W なので、音量の上限をファームで抑える。MAX98357A は 5 V・8 Ω で 1 W を超えて出せる。
 - 高音質のスピーカーは要らない。インターホンの回線は 300〜3400 Hz ほどしか通さないためである。効くのは、声の帯域がこもらずに出ること、小さめの音量で歪まないこと、親機のマイクの穴に向けて置くことである。
 - スピーカーは小さな箱に取り付け、前面だけから音が出るようにする。裸のままだと、こもった薄い音になる。
 - I2S アンプが手に入らない場合は、アナログ入力のアンプモジュールと PSoC 6 の PWM 出力（簡単なフィルター付き）で代える。音質は落ちる。
@@ -199,7 +200,7 @@ flowchart LR
   subgraph Device[本体（親機の周り）]
     P6[PSoC 6<br/>CY8CPROTO-062-4343W<br/>PDM マイク / Wi-Fi]
     AMP[I2S アンプ<br/>MAX98357A]
-    SPK[スピーカー<br/>DXYD40-22P-4A]
+    SPK[スピーカー<br/>直径 20 mm・8Ω・1W]
     SV[SG90 ×2<br/>+ 押下アーム]
     PWR[5V 電源<br/>USB AC アダプター]
   end
@@ -228,7 +229,7 @@ flowchart LR
 | PSoC 6（CY8CPROTO-062-4343W） | 本体のすべての制御。チャイム検知、収音、再生、押下、通信 | PDM マイク（1個）、I2S、PWM（TCPWM）、Wi-Fi（CYW4343W）、外付け QSPI フラッシュ、FreeRTOS |
 | SG90 ×2 | 【通話】と【終了】を1つずつ押す（[4.4](#44-押下機構)） | PWM 入力 |
 | I2S アンプ（MAX98357A） | スピーカーを鳴らす | I2S 入力、5V 電源 |
-| スピーカー DXYD40-22P-4A | 返答の声を親機のマイクへ届ける | 4Ω・3W |
+| スピーカー（直径 20 mm、マルツで購入） | 返答の声を親機のマイクへ届ける | 8Ω・1W、厚さ 4 mm 以下 |
 | 会話サーバー（labpc） | 中継、音声認識、返答の生成、音声合成、会話の文字の保存 | FastAPI、LiveKit |
 | Supabase | 来客と会話の記録、モードと設定、グループ、通知 | Edge Function（`device`、`push`）、Postgres（[history.md](history.md)） |
 | 住人アプリ MONBAN（`mobile/`） | 履歴の閲覧、通知、モードと設定の変更、グループ | React Native（Expo SDK 58） |
@@ -520,7 +521,7 @@ T3 は Day 1 の最初に行う。状態遷移の時間設定がこの結果で�
 | Panasonic VS-SGE20LA（親機 VS-MGE20、玄関子機 VS-VG562） | 1 組 | 対象のインターホン |
 | CY8CPROTO-062-4343W（PSoC 6） | 1 | 本体 |
 | SG90 | 2 以上 | 【通話】と【終了】の押下 |
-| スピーカー DXYD40-22P-4A（40mm・4Ω・3W） | 1 | 返答の声。ほかに DXYD50N-22Z-8A-F、T57C22C もある |
+| スピーカー（直径 20 mm・8 Ω・1 W、マルツで購入。見ていた品は GB 20-A、現物の型番は未確認） | 1 | 返答の声。筐体の条件は厚さ 4 mm 以下。DXYD40-22P-4A などの大きいスピーカーは使わない |
 | ELEGOO UNO R3 スターターキット | 1 | ジャンパー線、ブレッドボード、電解コンデンサを使う |
 | 会話サーバー（labpc） | 1 | 稼働中 |
 | Supabase プロジェクト | 1 | `tka_2601`（Free プラン、東京リージョン）。マイグレーションと Edge Function は適用済み |
@@ -569,7 +570,7 @@ T3 は Day 1 の最初に行う。状態遷移の時間設定がこの結果で�
 - CY8CPROTO-062-4343W: https://www.infineon.com/evaluation-board/cy8cproto-062-4343w
 - Infineon の I2S のサンプル（PROTO キットは Pmod I2S2 を使う例）: https://github.com/Infineon/mtb-example-psoc6-i2s
 - Adafruit MAX98357A（スイッチサイエンス）: https://www.switch-science.com/products/2749
-- 秋月電子 DXYD40-22P-4A: https://akizukidenshi.com/catalog/g/g116025/
+- マルツ GB 20-A（直径 20 mm・8 Ω・1 W）: https://www.marutsu.co.jp/pc/i/158755/
 - M5Stack BASIC（SG90 の動作確認に使用）: https://docs.m5stack.com/en/core/basic
 - 電話帯域と音声の聞き取りやすさ: https://canadianaudiologist.ca/linguistics-101-for-hearing-healthcare-professionals/?output=pdf
 - Panasonic VL-N35AHF の来客対応機能: https://panasonic.jp/door/products/VL-N35AHF/feature/visitor.html
