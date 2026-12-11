@@ -1,0 +1,54 @@
+{
+ "tension_MPa": 1.9,
+ "pitch_mm": 2.356,
+ "tooth_shear_MPa": 2.5,
+ "moment_Nmm": 273.0,
+ "hold": {
+  "52": {
+   "from_band": 10.5,
+   "with_press": 13.0,
+   "friction": 12.0,
+   "use": 1.08
+  },
+  "80": {
+   "from_band": 6.8,
+   "with_press": 9.3,
+   "friction": 12.0,
+   "use": 0.78
+  },
+  "129": {
+   "from_band": 4.2,
+   "with_press": 6.7,
+   "friction": 12.0,
+   "use": 0.56
+  },
+  "165": {
+   "from_band": 3.3,
+   "with_press": 5.8,
+   "friction": 12.0,
+   "use": 0.48
+  },
+  "210": {
+   "from_band": 2.6,
+   "with_press": 5.1,
+   "friction": 12.0,
+   "use": 0.42
+  }
+ },
+ "kits": {
+  "long": {
+   "lane": 126.0,
+   "print_len": 154.0,
+   "fits_bed": true,
+   "W_min": 96.0,
+   "W_max": 212.0
+  },
+  "short": {
+   "lane": 62.0,
+   "print_len": 90.0,
+   "fits_bed": true,
+   "W_min": 32.0,
+   "W_max": 84.0
+  }
+ }
+}

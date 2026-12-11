@@ -1,0 +1,323 @@
+{
+ "_note": "公式の取扱説明書・工事説明書の図から読んだ値（2026-11-20 調査）。寸法線のない図を測ったので ±5 mm 程度。高さは下端から。pocket = 側面の SD・リセットなど。mic = [左右どちらの縁から, その距離, 下端からの高さ]。shell = 前の殻の奥行き、inset = 後ろの箱が片側で引っ込む量。 Aiphone は公式の取説ダウンロードが停止中で、総合カタログ 2025-27 と第三者サイトにある公式取説から読んだ。左右方向の引っ込み量はどの資料にも寸法がない。",
+ "vlme30": {
+  "profile": "段付き",
+  "shell": 14,
+  "inset": 2,
+  "pocket": [],
+  "mic": [
+   "R",
+   8,
+   145
+  ],
+  "spk": [
+   "L",
+   15,
+   50
+  ],
+  "src": "panasonic.jp/door/p-db/VL-SE30KLA_manualdl.html"
+ },
+ "vlmwd302": {
+  "profile": "段付き",
+  "shell": 14,
+  "inset": 5,
+  "pocket": [
+   [
+    "R",
+    84,
+    131
+   ]
+  ],
+  "mic": [
+   "R",
+   30,
+   176
+  ],
+  "spk": [
+   "L",
+   18,
+   95
+  ],
+  "src": "panasonic.jp/door/p-db/VL-SWD302KL_manualdl.html"
+ },
+ "vlmwd505": {
+  "profile": "段付き",
+  "shell": 17,
+  "inset": 5,
+  "pocket": [
+   [
+    "L",
+    92,
+    133
+   ]
+  ],
+  "mic": [
+   "R",
+   22,
+   84
+  ],
+  "spk": [
+   "L",
+   16,
+   45
+  ],
+  "src": "panasonic.jp/door/p-db/VL-SWD505KF_manualdl.html"
+ },
+ "vlx70": {
+  "profile": "段付き",
+  "shell": 16,
+  "inset": 5,
+  "pocket": [
+   [
+    "R",
+    42,
+    65
+   ]
+  ],
+  "mic": [
+   "L",
+   21,
+   10
+  ],
+  "src": "panasonic.jp/door/p-db/VL-X70AHF_manualdl.html"
+ },
+ "vlme50": {
+  "profile": "段付き",
+  "shell": 14,
+  "inset": 3,
+  "pocket": [
+   [
+    "R",
+    85,
+    132
+   ]
+  ],
+  "mic": [
+   "R",
+   18,
+   178
+  ],
+  "spk": [
+   "L",
+   22,
+   55
+  ],
+  "src": "panasonic.jp/door/p-db/VL-SE50KPA_manualdl.html"
+ },
+ "vlmwh705": {
+  "profile": "段付き",
+  "shell": 20,
+  "inset": 7,
+  "pocket": [
+   [
+    "R",
+    68,
+    111
+   ]
+  ],
+  "mic": [
+   "R",
+   22,
+   47
+  ],
+  "spk": [
+   "L",
+   27,
+   45
+  ],
+  "src": "panasonic.jp/door/p-db/VL-SWH705KL_manualdl.html"
+ },
+ "vsmge20": {
+  "profile": "不明（背面は丸い）",
+  "pocket": [],
+  "mic": [
+   "R",
+   10,
+   118
+  ],
+  "src": "panasonic.jp/door/p-db/VS-SGE20LA_manualdl.html"
+ },
+ "vlwd623": {
+  "profile": "不明",
+  "pocket": [],
+  "mic": [
+   "C",
+   0,
+   5
+  ],
+  "src": "panasonic.jp/door/p-db/VL-WD623_manualdl.html"
+ },
+ "js1me": {
+  "profile": "段付き",
+  "shell": 16,
+  "inset": 5,
+  "pocket": [
+   [
+    "L",
+    40,
+    50
+   ],
+   [
+    "R",
+    79,
+    122
+   ]
+  ],
+  "mic": [
+   "R",
+   12,
+   160
+  ],
+  "src": "aiphone 総合カタログ 2025-27、JS-12E 取説"
+ },
+ "jl1m": {
+  "profile": "角が大きく丸い（寸法なし）",
+  "pocket": [
+   [
+    "L",
+    15,
+    25
+   ]
+  ],
+  "mic": [
+   "R",
+   19,
+   139
+  ],
+  "src": "JL-12 取説"
+ },
+ "jq1me": {
+  "profile": "段付き（寸法なし）",
+  "pocket": [
+   [
+    "L",
+    44,
+    54
+   ],
+   [
+    "R",
+    97,
+    134
+   ]
+  ],
+  "mic": [
+   "R",
+   18,
+   148
+  ],
+  "src": "JQ-12E 取説"
+ },
+ "ws2med": {
+  "profile": "段付き",
+  "shell": 16,
+  "inset": 3,
+  "pocket": [
+   [
+    "L",
+    65,
+    85
+   ],
+   [
+    "R",
+    91,
+    107
+   ]
+  ],
+  "mic": [
+   "R",
+   11,
+   120
+  ],
+  "src": "aiphone 総合カタログ 2025-27"
+ },
+ "wk2me": {
+  "profile": "段付き",
+  "shell": 17,
+  "inset": 4,
+  "pocket": [],
+  "src": "WK-24 カタログ（Wayback）。マイクの穴は 2 か所のどちらか不明"
+ },
+ "dearis": {
+  "profile": "埋込。出っ張りは前から 8.6 mm で最大、前後へわずかに細る",
+  "pocket": [
+   [
+    "L",
+    88,
+    98
+   ]
+  ],
+  "mic": [
+   "C",
+   0,
+   195
+  ],
+  "src": "VM-RMVU 仕様書（外観図）"
+ },
+ "gbm2mka": {
+  "profile": "前の板 + わずかに引っ込んだ後部",
+  "pocket": [
+   [
+    "L",
+    105,
+    115
+   ]
+  ],
+  "src": "PATMOα カタログ。マイクの表記なし"
+ },
+ "gbm2ms": {
+  "profile": "前の 12 mm は垂直、その後ろ 6.5 mm は壁側へ細る",
+  "shell": 12,
+  "inset": 2,
+  "pocket": [
+   [
+    "L",
+    47,
+    57
+   ]
+  ],
+  "mic": [
+   "L",
+   18,
+   48
+  ],
+  "src": "aiphone 総合カタログ 2025-27"
+ },
+ "gbm2m7": {
+  "profile": "前の 14.5 mm は垂直、後ろ 12 mm は内側へ細る",
+  "shell": 14.5,
+  "inset": 3,
+  "pocket": [
+   [
+    "R",
+    25,
+    51
+   ]
+  ],
+  "mic": [
+   "L",
+   20,
+   18
+  ],
+  "src": "aiphone 総合カタログ 2025-27"
+ },
+ "ws2wd": {
+  "profile": "不明（上が薄い）",
+  "pocket": [],
+  "mic": [
+   "C",
+   0,
+   5
+  ],
+  "src": "aiphone 総合カタログ 2025-27"
+ },
+ "wl1me": {
+  "profile": "不明",
+  "pocket": [],
+  "mic": [
+   "C",
+   0,
+   5
+  ],
+  "src": "aiphone 総合カタログ 2025-27"
+ }
+}

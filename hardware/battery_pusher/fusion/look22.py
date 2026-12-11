@@ -1,0 +1,101 @@
+# 見た目の版（曲線）: 有線の固定札版（wired21）と同じ寸法で、角をなくし、線と球で作る。VL-MWD505。
+# 機構の内部（歯、爪、段フック、溝）は mech21.py / wired21.py の形。この版は外から見える形だけ。
+# 座標: インターホンの中心 x=0、前面 z=0、壁は z=-27、y 上。単位 mm。
+import math
+import adsk.core, adsk.fusion
+
+SD = '/Users/atsushi/Desktop/projects/hackathon/JPHacks2026/tka_2601/.claude/worktrees/fusion-smooth-design-f57363/hardware/battery_pusher/fusion/stand.py'
+g = {'__name__': 'stand_lib'}
+exec(compile(open(SD).read(), SD, 'exec'), g)
+tbox, tcyl, sph, uni, sub, rbox, add, app, tbm, cm, P = (g[n] for n in ('tbox', 'tcyl', 'sph', 'uni', 'sub', 'rbox', 'add', 'app', 'tbm', 'cm', 'P'))
+g['COL'].update({'wing': (238, 238, 234), 'lane': (246, 246, 242), 'lane2': (228, 230, 234), 'body': (66, 70, 78), 'keygrey': (92, 98, 108),
+                 'padtpu': (40, 42, 46), 'cable': (50, 54, 62), 'pusher': (252, 252, 250), 'screen': (24, 26, 30)})
+
+W, H, D, SH, INS = 165.0, 192.0, 27.0, 17.0, 5.0
+XL, XR, YB = -W / 2, W / 2, -H / 2
+YR, L = -46.0, 150.0
+KEYS = ((-44.0, -78.0), (44.0, -78.0))
+WING_Y = (-81.0, -11.0)
+PADS = (-68.0, -30.0)
+
+
+def rround(x0, y0, z0, x1, y1, z1, r, rcorner=0.0):
+    """全部の縁を r で丸めた箱（rcorner>0 なら、上から見た角も丸める）。"""
+    des = adsk.fusion.Design.cast(app.activeProduct)
+    occ = des.rootComponent.occurrences.addNewComponent(adsk.core.Matrix3D.create())
+    c = occ.component
+    base = rbox(x0, y0, z0, x1, y1, z1, rcorner) if rcorner > 0 else tbox(x0, y0, z0, x1, y1, z1)
+    body = c.bRepBodies.add(base)
+    col = adsk.core.ObjectCollection.create()
+    for e in body.edges:
+        col.add(e)
+    fi = c.features.filletFeatures.createInput()
+    fi.edgeSetInputs.addConstantRadiusEdgeSet(col, adsk.core.ValueInput.createByReal(cm(r)), True)
+    c.features.filletFeatures.add(fi)
+    out = tbm.copy(c.bRepBodies.item(0))
+    occ.deleteMe()
+    return out
+
+
+def build(show_cover=True):
+    doc = app.activeDocument
+    if doc is None or doc.name.replace('*', '').strip() != 'MONBAN_look_v22':
+        doc = app.documents.add(adsk.core.DocumentTypes.FusionDesignDocumentType)
+        doc.name = 'MONBAN_look_v22'
+    des = adsk.fusion.Design.cast(app.activeProduct)
+    if des.designType != adsk.fusion.DesignTypes.DirectDesignType:
+        des.designType = adsk.fusion.DesignTypes.DirectDesignType
+    root = des.rootComponent
+    for i in reversed(range(root.occurrences.count)):
+        root.occurrences.item(i).deleteMe()
+    occ = root.occurrences.addNewComponent(adsk.core.Matrix3D.create())
+    c = occ.component
+    c.name = 'look22_vlmwd505'
+    body = rbox(XL, YB, -SH, XR, YB + H, 0, 8.0)
+    uni(body, rbox(XL + INS, YB + INS, -D, XR - INS, YB + H - INS, -SH, 2.0))
+    add(c, des, body, 'intercom', 'body')
+    add(c, des, rbox(-56, -2, 0, 56, 62, 0.3, 6.0), 'screen', 'screen')
+    for i, (kx, ky) in enumerate(KEYS):
+        add(c, des, rbox(kx - 31, ky - 13, 0, kx + 31, ky + 13, 0.9, 12.9), 'key%d' % i, 'keygrey')        # 通話・終了キーは楕円形の丸み
+    # レーン: 太さ 5 の丸い線。端は半円。上のレーン（左の翼から）と下のレーン（右の翼から）
+    zc0, zc1 = 0.6, 10.6
+    upper = rround(XL - 28.0, YR, zc0, XL + L, YR + 5.0, zc1, 2.45)
+    lower = rround(XR - L, YR - 5.0, zc0, XR + 28.0, YR, zc1, 2.45)
+    # 根元は球（線の端が玉になる）
+    for nm, xc, ym in (('upper', XL - 19.0, YR + 2.5), ('lower', XR + 19.0, YR - 2.5)):
+        ball = sph((xc, ym, 5.6), 7.2)
+        uni(upper if nm == 'upper' else lower, ball)
+    add(c, des, upper, 'lane_upper', 'lane')
+    add(c, des, lower, 'lane_lower', 'lane2')
+    # 翼: 縦長のカプセル。前面は丸く盛り上げる（親機の翼は右）
+    for sd, tg in ((-1, 'L'), (1, 'R')):
+        edge = XL if sd < 0 else XR
+        xa, xb = sorted((edge + sd * 6.0, edge + sd * 30.0))
+        y0, y1 = WING_Y
+        wing = rround(xa, y0, -12.0, xb, y1, 0.0, 5.5, 11.9)
+        add(c, des, wing, 'wing_' + tg, 'wing')
+        for n, yp in enumerate(PADS):
+            add(c, des, sph((edge + sd * 4.3, yp, -5.0), 4.5), 'pad_%s%d' % (tg, n + 1), 'padtpu')
+    # USB ケーブル（親機の翼の下から）
+    xcab = XR + 18.0
+    add(c, des, tcyl((xcab, WING_Y[0] + 3.0, -6.0), (xcab, WING_Y[0] - 40.0, -6.0), 1.6), 'usb_cable', 'cable')
+    # 札: 2 個。小石の形（上から見て長いカプセル、縁は半径 6 で全部丸める）。帯の通り道は下から
+    for i, (kx, ky) in enumerate(KEYS):
+        p = rround(kx - 14.0, -86.0, 2.1, kx + 14.0, -39.5, 15.9, 6.2, 13.0)
+        sub(p, tbox(kx - 15, YR - 5.3, 0.0, kx + 15, YR + 5.3, 10.9))
+        add(c, des, p, 'pusher%d' % i, 'pusher')
+        add(c, des, sph((kx, ky, 3.2), 3.4), 'finger%d' % i, 'padtpu')                    # 指先の玉
+    return c, des
+
+
+def cam(eye, target, up=(0, 1, 0), ext=40):
+    vp = app.activeViewport
+    c_ = vp.camera
+    c_.isSmoothTransition = False
+    c_.cameraType = adsk.core.CameraTypes.OrthographicCameraType
+    c_.target = adsk.core.Point3D.create(*[v / 10.0 for v in target])
+    c_.eye = adsk.core.Point3D.create(*[v / 10.0 for v in eye])
+    c_.upVector = adsk.core.Vector3D.create(*up)
+    c_.viewExtents = ext / 10.0
+    vp.camera = c_
+    vp.refresh()

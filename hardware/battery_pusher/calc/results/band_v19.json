@@ -1,0 +1,62 @@
+{
+ "moment_Nmm": 366.0,
+ "parts": {
+  "outer": {
+   "size": "9.52×4.76",
+   "bore": [
+    8.81,
+    4.05
+   ],
+   "EI": 3690221,
+   "bow_165": 0.34,
+   "bow_210": 0.55,
+   "stress": 23.6
+  },
+  "inner": {
+   "size": "7.94×3.97",
+   "bore": [
+    7.23,
+    3.26
+   ],
+   "EI": 2053236,
+   "bow_165": 0.61,
+   "bow_210": 0.98,
+   "stress": 35.4
+  },
+  "v18_al_flat": {
+   "size": "10.00×3.00",
+   "bore": null,
+   "EI": 1575000,
+   "bow_165": 0.79,
+   "bow_210": 1.28,
+   "stress": 24.4
+  }
+ },
+ "step": {
+  "y": 0.79,
+  "z": 0.4
+ },
+ "fit": {
+  "clear_y": 0.87,
+  "clear_z": 0.08,
+  "slop_deg_overlap30": 0.16
+ },
+ "twist": {
+  "torque_Nmm": 190.0,
+  "deg": 0.32,
+  "tip_loss_mm": 0.21,
+  "joint_slop_tip_mm": 0.35
+ },
+ "range": {
+  "long": {
+   "Lo": 112,
+   "W_min": 92,
+   "W_max": 214
+  },
+  "short": {
+   "Lo": 62,
+   "W_min": 42,
+   "W_max": 114
+  }
+ }
+}

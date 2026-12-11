@@ -1,0 +1,1060 @@
+{
+ "vlme30": {
+  "group": "戸建て",
+  "name": "Panasonic VL-ME30 / ME25 / ME31 / MGZ30",
+  "W": 129,
+  "H": 169,
+  "D": 29,
+  "rc": 7,
+  "edge": 3,
+  "screen": [
+   0,
+   40,
+   74,
+   56
+  ],
+  "grille": [
+   -44,
+   -12,
+   22,
+   12,
+   4
+  ],
+  "leds": [
+   [
+    -14,
+    -12
+   ]
+  ],
+  "press": [
+   "talk"
+  ],
+  "buttons": [
+   {
+    "label": "再生",
+    "role": "other",
+    "cx": 4,
+    "cy": -12,
+    "w": 7,
+    "h": 7,
+    "shape": "round"
+   },
+   {
+    "label": "モニター",
+    "role": "other",
+    "cx": 18,
+    "cy": -12,
+    "w": 7,
+    "h": 7,
+    "shape": "round"
+   },
+   {
+    "label": "室内通話",
+    "role": "other",
+    "cx": 32,
+    "cy": -12,
+    "w": 7,
+    "h": 7,
+    "shape": "round"
+   },
+   {
+    "label": "メニュー",
+    "role": "other",
+    "cx": 46,
+    "cy": -12,
+    "w": 7,
+    "h": 7,
+    "shape": "round"
+   },
+   {
+    "label": "通話／終了",
+    "role": "talk",
+    "cx": 0,
+    "cy": -62,
+    "w": 119,
+    "h": 40,
+    "shape": "rect",
+    "r": 6,
+    "h_up": 0.8,
+    "px": 0,
+    "py": -52
+   }
+  ]
+ },
+ "vlmwd302": {
+  "group": "戸建て",
+  "name": "Panasonic VL-MWD302 / MWE210 / MWZ200 / ME35 / MV38 / MN35A",
+  "W": 143,
+  "H": 186,
+  "D": 23.5,
+  "rc": 8,
+  "edge": 3,
+  "screen": [
+   0,
+   45,
+   76,
+   57
+  ],
+  "grille": [
+   -50,
+   -22,
+   20,
+   10,
+   3
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "4 方向キー",
+    "role": "other",
+    "cx": 0,
+    "cy": -18,
+    "w": 22,
+    "h": 22,
+    "shape": "round"
+   },
+   {
+    "label": "F1",
+    "role": "other",
+    "cx": -30,
+    "cy": -12,
+    "w": 12,
+    "h": 7,
+    "shape": "rect",
+    "r": 3
+   },
+   {
+    "label": "F2",
+    "role": "other",
+    "cx": -30,
+    "cy": -26,
+    "w": 12,
+    "h": 7,
+    "shape": "rect",
+    "r": 3
+   },
+   {
+    "label": "室内通話",
+    "role": "other",
+    "cx": 30,
+    "cy": -12,
+    "w": 12,
+    "h": 7,
+    "shape": "rect",
+    "r": 3
+   },
+   {
+    "label": "メニュー",
+    "role": "other",
+    "cx": 30,
+    "cy": -26,
+    "w": 12,
+    "h": 7,
+    "shape": "rect",
+    "r": 3
+   },
+   {
+    "label": "モニター",
+    "role": "other",
+    "cx": 52,
+    "cy": -19,
+    "w": 12,
+    "h": 7,
+    "shape": "rect",
+    "r": 3
+   },
+   {
+    "label": "通話",
+    "role": "talk",
+    "cx": -35,
+    "cy": -72,
+    "w": 66,
+    "h": 28,
+    "shape": "rect",
+    "r": 5,
+    "h_up": 0.9
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "cx": 35,
+    "cy": -72,
+    "w": 66,
+    "h": 28,
+    "shape": "rect",
+    "r": 5,
+    "h_up": 0.9
+   }
+  ]
+ },
+ "vlmwd505": {
+  "group": "戸建て",
+  "name": "Panasonic VL-MWD505 / X50AHF",
+  "W": 165,
+  "H": 192,
+  "D": 27,
+  "rc": 8,
+  "edge": 3,
+  "screen": [
+   0,
+   30,
+   112,
+   64
+  ],
+  "grille": [
+   -56,
+   -36,
+   22,
+   10,
+   3
+  ],
+  "camera": [
+   0,
+   -78,
+   5
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "cx": -44,
+    "cy": -78,
+    "w": 62,
+    "h": 26,
+    "shape": "rect",
+    "r": 5,
+    "h_up": 0.9
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "cx": 44,
+    "cy": -78,
+    "w": 62,
+    "h": 26,
+    "shape": "rect",
+    "r": 5,
+    "h_up": 0.9
+   }
+  ]
+ },
+ "vlx70": {
+  "group": "戸建て",
+  "name": "Panasonic VL-X70AHF / MX70A（画面キーのみ）",
+  "W": 192,
+  "H": 135,
+  "D": 29,
+  "rc": 8,
+  "edge": 3,
+  "touch": true,
+  "screen": [
+   0,
+   6,
+   160,
+   104
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "画面の通話",
+    "role": "talk",
+    "cx": -14,
+    "cy": -27.5,
+    "w": 30,
+    "h": 12,
+    "shape": "rect",
+    "r": 3,
+    "h_up": 0.5
+   },
+   {
+    "label": "画面のロック",
+    "role": "other",
+    "cx": 17,
+    "cy": -27.5,
+    "w": 30,
+    "h": 12,
+    "shape": "rect",
+    "r": 3,
+    "h_up": 0.5
+   },
+   {
+    "label": "画面の終了",
+    "role": "end",
+    "cx": 49,
+    "cy": -27.5,
+    "w": 30,
+    "h": 12,
+    "shape": "rect",
+    "r": 3,
+    "h_up": 0.5
+   }
+  ]
+ },
+ "vlme50": {
+  "group": "戸建て",
+  "name": "Panasonic VL-ME50",
+  "W": 161,
+  "H": 186,
+  "D": 23,
+  "rc": 8,
+  "edge": 3,
+  "rough": true,
+  "screen": [
+   0,
+   35,
+   110,
+   70
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "cx": -40,
+    "cy": -72,
+    "w": 70,
+    "h": 28,
+    "shape": "rect",
+    "r": 5,
+    "h_up": 0.9
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "cx": 40,
+    "cy": -72,
+    "w": 70,
+    "h": 28,
+    "shape": "rect",
+    "r": 5,
+    "h_up": 0.9
+   }
+  ]
+ },
+ "vlmwh705": {
+  "group": "戸建て",
+  "name": "Panasonic VL-MWH705 / SWZ700 / SWE710",
+  "W": 210,
+  "H": 183.5,
+  "D": 29,
+  "rc": 8,
+  "edge": 3,
+  "rough": true,
+  "screen": [
+   0,
+   22,
+   160,
+   100
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "cx": -65,
+    "cy": -62,
+    "w": 70,
+    "h": 24,
+    "shape": "rect",
+    "r": 5,
+    "h_up": 0.9
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "cx": 65,
+    "cy": -62,
+    "w": 70,
+    "h": 24,
+    "shape": "rect",
+    "r": 5,
+    "h_up": 0.9
+   }
+  ]
+ },
+ "js1me": {
+  "group": "戸建て",
+  "name": "Aiphone JS-1ME-T",
+  "W": 129,
+  "H": 169,
+  "D": 28,
+  "rc": 9,
+  "edge": 3,
+  "panel": [
+   0,
+   23,
+   110,
+   114,
+   6
+  ],
+  "screen": [
+   0,
+   45,
+   71,
+   53
+  ],
+  "leds": [
+   [
+    0,
+    -42
+   ]
+  ],
+  "press": [
+   "talk"
+  ],
+  "buttons": [
+   {
+    "label": "モニター",
+    "role": "other",
+    "cx": 40,
+    "cy": -22,
+    "w": 9,
+    "h": 9,
+    "shape": "round"
+   },
+   {
+    "label": "通話／終了",
+    "role": "talk",
+    "cx": 0,
+    "cy": -68,
+    "w": 112,
+    "h": 26,
+    "shape": "rect",
+    "r": 6,
+    "h_up": 0.8,
+    "px": 0,
+    "py": -62
+   }
+  ]
+ },
+ "jl1m": {
+  "group": "戸建て",
+  "name": "Aiphone JL-1M-T",
+  "W": 130,
+  "H": 170,
+  "D": 26,
+  "rc": 8,
+  "edge": 3,
+  "rough": true,
+  "screen": [
+   0,
+   28,
+   90,
+   68
+  ],
+  "press": [
+   "talk"
+  ],
+  "buttons": [
+   {
+    "label": "通話／終了",
+    "role": "talk",
+    "cx": 38,
+    "cy": -62,
+    "w": 40,
+    "h": 26,
+    "shape": "rect",
+    "r": 5,
+    "h_up": 0.9
+   }
+  ]
+ },
+ "jq1me": {
+  "group": "戸建て",
+  "name": "Aiphone JQ-1ME-T",
+  "W": 130,
+  "H": 170,
+  "D": 26,
+  "rc": 8,
+  "edge": 3,
+  "rough": true,
+  "screen": [
+   0,
+   28,
+   90,
+   68
+  ],
+  "press": [
+   "talk"
+  ],
+  "buttons": [
+   {
+    "label": "通話／終了",
+    "role": "talk",
+    "cx": 0,
+    "cy": -62,
+    "w": 100,
+    "h": 26,
+    "shape": "rect",
+    "r": 5,
+    "h_up": 0.9
+   }
+  ]
+ },
+ "ws2med": {
+  "group": "戸建て",
+  "name": "Aiphone WS-2MED-T / WS-1ME-T / JT-2ME-T / JU-1MEK",
+  "W": 135,
+  "H": 180,
+  "D": 22,
+  "rc": 8,
+  "edge": 3,
+  "rough": true,
+  "screen": [
+   0,
+   30,
+   95,
+   72
+  ],
+  "press": [
+   "talk"
+  ],
+  "buttons": [
+   {
+    "label": "通話／終了",
+    "role": "talk",
+    "cx": 0,
+    "cy": -73,
+    "w": 100,
+    "h": 16,
+    "shape": "rect",
+    "r": 5,
+    "h_up": 0.9
+   }
+  ]
+ },
+ "wk2me": {
+  "group": "戸建て",
+  "name": "Aiphone WK-2ME-T（静電キー）",
+  "W": 150,
+  "H": 186,
+  "D": 27.5,
+  "rc": 8,
+  "edge": 3,
+  "rough": true,
+  "touch": true,
+  "screen": [
+   0,
+   30,
+   110,
+   80
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "静電の通話",
+    "role": "talk",
+    "cx": -40,
+    "cy": -68,
+    "w": 50,
+    "h": 20,
+    "shape": "rect",
+    "r": 4,
+    "h_up": 0.5
+   },
+   {
+    "label": "静電の終了",
+    "role": "end",
+    "cx": 40,
+    "cy": -68,
+    "w": 50,
+    "h": 20,
+    "shape": "rect",
+    "r": 4,
+    "h_up": 0.5
+   }
+  ]
+ },
+ "vsmge20": {
+  "group": "子機",
+  "name": "Panasonic VS-MGE20 / VL-MGE20（充電台）",
+  "W": 80,
+  "H": 123,
+  "D": 24.5,
+  "rc": 14,
+  "edge": 4,
+  "screen": [
+   0,
+   25,
+   60,
+   45
+  ],
+  "mic": [
+   30,
+   56
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "stand": {
+   "W": 95,
+   "H": 66.2,
+   "D": 64.2,
+   "lift": 15
+  },
+  "buttons": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "cx": -25,
+    "cy": -20.0,
+    "w": 14.6,
+    "h": 12.0,
+    "shape": "rect",
+    "r": 4
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "cx": 26,
+    "cy": -44.5,
+    "w": 8.0,
+    "h": 8.0,
+    "shape": "round"
+   },
+   {
+    "label": "モニター",
+    "role": "other",
+    "cx": 25,
+    "cy": -20.0,
+    "w": 14.6,
+    "h": 12.0,
+    "shape": "rect",
+    "r": 4
+   },
+   {
+    "label": "4 方向キー",
+    "role": "other",
+    "cx": 0,
+    "cy": -20,
+    "w": 17,
+    "h": 17,
+    "shape": "round"
+   },
+   {
+    "label": "再生",
+    "role": "other",
+    "cx": -25,
+    "cy": -44.5,
+    "w": 8.0,
+    "h": 8.0,
+    "shape": "round"
+   },
+   {
+    "label": "メニュー",
+    "role": "other",
+    "cx": 0,
+    "cy": -44.5,
+    "w": 8.0,
+    "h": 8.0,
+    "shape": "round"
+   }
+  ],
+  "_measured": "2026-11-24 マニュアル p.10 の正面図を 123 mm で換算（±1 mm）。下の段のキーの下端は本体下端から 13.0 mm"
+ },
+ "vlwd623": {
+  "group": "子機",
+  "name": "Panasonic VL-WD623 / WD616",
+  "W": 52,
+  "H": 173,
+  "D": 30,
+  "rc": 12,
+  "edge": 4,
+  "screen": [
+   0,
+   50,
+   44,
+   34
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "cx": -12,
+    "cy": -23.5,
+    "w": 14,
+    "h": 8,
+    "shape": "rect",
+    "r": 3
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "cx": 12,
+    "cy": -23.5,
+    "w": 14,
+    "h": 8,
+    "shape": "rect",
+    "r": 3
+   },
+   {
+    "label": "ダイヤルカバー",
+    "role": "other",
+    "cx": 0,
+    "cy": -55,
+    "w": 42,
+    "h": 40,
+    "shape": "rect",
+    "r": 4,
+    "h_up": 0.6
+   }
+  ]
+ },
+ "ws2wd": {
+  "group": "子機",
+  "name": "Aiphone WS-2WD",
+  "W": 55,
+  "H": 160,
+  "D": 27.5,
+  "rc": 12,
+  "edge": 4,
+  "rough": true,
+  "screen": [
+   0,
+   45,
+   46,
+   36
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "cx": 0,
+    "cy": -15,
+    "w": 30,
+    "h": 10,
+    "shape": "rect",
+    "r": 3
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "cx": 0,
+    "cy": -35,
+    "w": 30,
+    "h": 10,
+    "shape": "rect",
+    "r": 3
+   }
+  ]
+ },
+ "wl1me": {
+  "group": "子機",
+  "name": "Aiphone WL-1ME",
+  "W": 57,
+  "H": 149,
+  "D": 27,
+  "rc": 12,
+  "edge": 4,
+  "rough": true,
+  "screen": [
+   0,
+   40,
+   48,
+   36
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "通話",
+    "role": "talk",
+    "cx": 0,
+    "cy": -18,
+    "w": 38,
+    "h": 10,
+    "shape": "rect",
+    "r": 3
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "cx": 0,
+    "cy": -42,
+    "w": 20,
+    "h": 10,
+    "shape": "rect",
+    "r": 3
+   }
+  ]
+ },
+ "dearis": {
+  "group": "集合",
+  "name": "Aiphone dearis VM-RMVU",
+  "W": 180,
+  "H": 240,
+  "D": 14.8,
+  "rc": 6,
+  "edge": 2.5,
+  "screen": [
+   0,
+   28,
+   155,
+   87
+  ],
+  "grille": [
+   0,
+   -52,
+   46,
+   10,
+   4
+  ],
+  "leds": [
+   [
+    -70,
+    -24
+   ],
+   [
+    -62,
+    -24
+   ],
+   [
+    -54,
+    -24
+   ]
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "非常",
+    "role": "other",
+    "cx": 68,
+    "cy": 100,
+    "w": 18,
+    "h": 10,
+    "shape": "rect",
+    "r": 3
+   },
+   {
+    "label": "ホーム",
+    "role": "other",
+    "cx": 0,
+    "cy": -28,
+    "w": 12,
+    "h": 12,
+    "shape": "round"
+   },
+   {
+    "label": "警報停止",
+    "role": "other",
+    "cx": 60,
+    "cy": -28,
+    "w": 22,
+    "h": 9,
+    "shape": "rect",
+    "r": 3
+   },
+   {
+    "label": "解錠",
+    "role": "unlock",
+    "cx": -52,
+    "cy": -92,
+    "w": 40,
+    "h": 17,
+    "shape": "rect",
+    "r": 4
+   },
+   {
+    "label": "通話",
+    "role": "talk",
+    "cx": 0,
+    "cy": -92,
+    "w": 40,
+    "h": 17,
+    "shape": "rect",
+    "r": 4
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "cx": 52,
+    "cy": -92,
+    "w": 40,
+    "h": 17,
+    "shape": "rect",
+    "r": 4
+   }
+  ]
+ },
+ "gbm2mka": {
+  "group": "集合",
+  "name": "Aiphone PATMOα GBM-2MKA",
+  "W": 122,
+  "H": 217,
+  "D": 23.5,
+  "rc": 6,
+  "edge": 2.5,
+  "rough": true,
+  "screen": [
+   0,
+   40,
+   100,
+   75
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "解錠",
+    "role": "unlock",
+    "cx": -40,
+    "cy": -85,
+    "w": 30,
+    "h": 16,
+    "shape": "rect",
+    "r": 4
+   },
+   {
+    "label": "通話",
+    "role": "talk",
+    "cx": 0,
+    "cy": -85,
+    "w": 30,
+    "h": 16,
+    "shape": "rect",
+    "r": 4
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "cx": 40,
+    "cy": -85,
+    "w": 30,
+    "h": 16,
+    "shape": "rect",
+    "r": 4
+   }
+  ]
+ },
+ "gbm2ms": {
+  "group": "集合",
+  "name": "Aiphone GBM-2MS（埋込）",
+  "W": 135,
+  "H": 120,
+  "D": 18.5,
+  "rc": 6,
+  "edge": 2.5,
+  "rough": true,
+  "screen": [
+   0,
+   18,
+   100,
+   62
+  ],
+  "press": [
+   "talk",
+   "end"
+  ],
+  "buttons": [
+   {
+    "label": "解錠",
+    "role": "unlock",
+    "cx": -45,
+    "cy": -38,
+    "w": 34,
+    "h": 14,
+    "shape": "rect",
+    "r": 4
+   },
+   {
+    "label": "通話",
+    "role": "talk",
+    "cx": 0,
+    "cy": -38,
+    "w": 34,
+    "h": 14,
+    "shape": "rect",
+    "r": 4
+   },
+   {
+    "label": "終了",
+    "role": "end",
+    "cx": 45,
+    "cy": -38,
+    "w": 34,
+    "h": 14,
+    "shape": "rect",
+    "r": 4
+   }
+  ]
+ },
+ "gbm2m7": {
+  "group": "集合",
+  "name": "Aiphone GBM-2M7（画面キーのみ）",
+  "W": 210,
+  "H": 155,
+  "D": 26.8,
+  "rc": 6,
+  "edge": 3,
+  "rough": true,
+  "touch": true,
+  "screen": [
+   0,
+   0,
+   185,
+   130
+  ],
+  "press": [
+   "talk"
+  ],
+  "buttons": [
+   {
+    "label": "画面の解錠",
+    "role": "unlock",
+    "cx": -72,
+    "cy": 50,
+    "w": 34,
+    "h": 14,
+    "shape": "rect",
+    "r": 3,
+    "h_up": 0.5
+   },
+   {
+    "label": "画面の話す",
+    "role": "talk",
+    "cx": 72,
+    "cy": 50,
+    "w": 34,
+    "h": 14,
+    "shape": "rect",
+    "r": 3,
+    "h_up": 0.5
+   }
+  ]
+ }
+}
